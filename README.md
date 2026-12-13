@@ -10,6 +10,14 @@ tasks saved to `localStorage` so they survive a refresh.
 > Front-end only. Tasks are stored per browser in `localStorage`; there is no
 > account, sync or server, so tasks do not follow you to another device.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## The problem
 
 Most to-do apps open with an account, a sync engine and a pricing page before you
